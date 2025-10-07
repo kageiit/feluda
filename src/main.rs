@@ -13,7 +13,6 @@ use std::error::Error;
 use table::App;
 
 fn main() -> Result<(), Box<dyn Error>> {
-    let args = Cli::parse();
     if args.debug {
         cli::set_debug_mode(true);
     }
